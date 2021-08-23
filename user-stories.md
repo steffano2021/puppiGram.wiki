@@ -65,37 +65,34 @@
 
 ### like an image
 
-* When I'm on the `/shopping-cart` page:
-  * As a LI user I want to be able to see all my items with their quantities and their prices.
-  * As a LI user I want to be able to see the subtotal and purchase button at the bottom of the page.
-  * I can get to my shopping cart page from the nav bar
+* When I'm on the home or image page:
+  * As a logged-in user, I can like an image.
 
 ### View likes on an image
 
-* When I'm on the `/shopping-cart` page:
-  * As a LI user I want to be able to update the quantity of each item in my cart.  
-* As a LI user I want to be able to add items to my cart from the product page.
+* When I'm on the image or home page:
+  * As a logged-in user, I can see who else has liked the image.
 
 ### Delete a like on an image
 
-* When I'm on the `/shopping-cart` page:
- * As a LI user I want to be able to delete items from my cart.
+* When I'm on the image or home page:
+ * As a logged-in user, I can unlike the image.
 
 # Commenting
 
 ### Post a comment on an image 
 
-* When I'm on the `/products/:id` page:
-  * As a LI user I want to be able to leave a review on the product page of products I've purchased.
+* When I'm on the image or home page:
+  * As a logged-in user, I can comment on the image below it.
 
 ### View comments associated to an image
 
-* When I'm on the `/products/:id` page:
-  * As a LI _or_ LO user I want to be able to view the reviews on a product page.
+* When I'm on the image or home page:
+  * As a logged-in user, I can view mine and other comments people have left.
 
 ### Update your comments
 
-* When I'm on the `/product/:id` page:
+* When I'm on the image or home page:
   * As a LI user I want to be able to edit my review.
     * I can click the "Edit" button next to my review and edit it.
 
