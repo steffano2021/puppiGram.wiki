@@ -93,19 +93,25 @@
 ### Update your comments
 
 * When I'm on the image or home page:
-  * As a LI user I want to be able to edit my review.
-    * I can click the "Edit" button next to my review and edit it.
+  * As a logged-in user, I cam edit my comments.
+    * I can click the "Edit" button next to my comment and edit it.
 
 ### Delete a comment
 
-* When I'm on the `/product/:id` page:
-  * As a LI user I want to be able to delete my review.
-    * By clicking the "Delete" button next to my review I can delete the review.
+* When I'm on the image or home page:
+  * As a logged-in user, I can delete my comment.
+    * By clicking the "Delete" button next to my comment.
 
 # Following % Photo feed
 
-* As a LO _or_ LI user I can use the search bar to find products by name.
-  * I want to be able to search a product by name and have the search return any products that match my input.
+### Following
+  * As a logged-in user, I can follow other users by clicking follow on their profile page.
+
+### Unfollowing
+  * As a logged-in user, I can unfollow other users by clicking unfollow on their profile page.
+
+### feed
+  * As a logged-in user, I can see only images people I am following have posted. 
 
 # Bonus: 
 
