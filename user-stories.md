@@ -31,41 +31,40 @@
 
 ### Log Out
 
-* As a logged in(LI) user, I want to log out via an easy to find log out button on the navigation bar.
+* As a logged-in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent product listings.
-      * So that I can easily log out to keep my information secure.
+    * I can log out of my account and be redirected to the login page.
 
 # Images
 
 ### Post an image
 
-* As a LI user I want to be able to create a new product listing. 
-  * When I'm on the `/products/new` page:
-    * I can create and submit a new product.
-    * So that I can make lots of money.
+* As a logged-in user, I want to be able to post a new image. 
+  * When I'm on the `/images/new` page:
+    * I can create and post a new image.
+    * the image can include a caption.
 
 ### View images
 
-* As a logged-out(LO) _or_ LI user I want to be able to view the most recent posted products on the landing page.
-* If you are LI or LO users I want to be able to go to a specific product page where I can also view the reviews and product descriptions.
-* If I am a LI user I want to be able to see a purchasing button on the product page.
+* As a logged-in user, I can view the most recent posted images on the home page.
+* As a logged-out, I cannot view anything until I log-in or sign-up.
 
 ### Update your images 
 
-* As a LI user I want to be able to edit and update my created product listing when I click the edit button on the product page.
-  * When I am on the `/products/:id` page:
-    * I can click "Edit" to make permanent changes to the product listed.
+* As a logged-in user, I can edit and update my images from its page.
+  * When I am on the `/image/:id` page:
+    * I can click "Edit" to make permanent changes to the image.
 
 ### Delete an image
 
-* As a LI user I want to be able to delete my product that I've listed by clicking the Delete button associated with the product.
+* As a logged-in user, I can delete my images by clicking the Delete button from its page.
   * When I'm on the `/products/:id` page:
-    * I can click on "Delete" to permanently delete a product.
+    * I can click on "Delete" to permanently delete an image.
 
 # Likes
 
 ### like an image
+
 * When I'm on the `/shopping-cart` page:
   * As a LI user I want to be able to see all my items with their quantities and their prices.
   * As a LI user I want to be able to see the subtotal and purchase button at the bottom of the page.
