@@ -110,11 +110,11 @@
 ### Unfollowing
   * As a logged-in user, I can unfollow other users by clicking unfollow on their profile page.
 
-### feed
+### Feed
   * As a logged-in user, I can see only images people I am following have posted. 
 
 # Bonus: 
 
-### Direct messaging
+### Direct Messaging
 
 ### Hashtags
