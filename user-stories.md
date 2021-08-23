@@ -36,77 +36,83 @@
     * I can log out of my account and be redirected to a page displaying recent product listings.
       * So that I can easily log out to keep my information secure.
 
-# Product Listing
+# Images
 
-### Create product 
+### Post an image
 
 * As a LI user I want to be able to create a new product listing. 
   * When I'm on the `/products/new` page:
     * I can create and submit a new product.
     * So that I can make lots of money.
 
-### Viewing
+### View images
 
 * As a logged-out(LO) _or_ LI user I want to be able to view the most recent posted products on the landing page.
 * If you are LI or LO users I want to be able to go to a specific product page where I can also view the reviews and product descriptions.
 * If I am a LI user I want to be able to see a purchasing button on the product page.
 
-### Updating 
+### Update your images 
 
 * As a LI user I want to be able to edit and update my created product listing when I click the edit button on the product page.
   * When I am on the `/products/:id` page:
     * I can click "Edit" to make permanent changes to the product listed.
 
-### Deleting 
+### Delete an image
 
 * As a LI user I want to be able to delete my product that I've listed by clicking the Delete button associated with the product.
   * When I'm on the `/products/:id` page:
     * I can click on "Delete" to permanently delete a product.
 
-# Shopping Cart
+# Likes
 
-### Viewing
+### like an image
 * When I'm on the `/shopping-cart` page:
   * As a LI user I want to be able to see all my items with their quantities and their prices.
   * As a LI user I want to be able to see the subtotal and purchase button at the bottom of the page.
   * I can get to my shopping cart page from the nav bar
 
-### Updating
+### View likes on an image
 
 * When I'm on the `/shopping-cart` page:
   * As a LI user I want to be able to update the quantity of each item in my cart.  
 * As a LI user I want to be able to add items to my cart from the product page.
 
-### Deleting
+### Delete a like on an image
 
 * When I'm on the `/shopping-cart` page:
  * As a LI user I want to be able to delete items from my cart.
 
-# Reviews
+# Commenting
 
-### Creating 
+### Post a comment on an image 
 
 * When I'm on the `/products/:id` page:
   * As a LI user I want to be able to leave a review on the product page of products I've purchased.
 
-### Viewing
+### View comments associated to an image
 
 * When I'm on the `/products/:id` page:
   * As a LI _or_ LO user I want to be able to view the reviews on a product page.
 
-### Updating
+### Update your comments
 
 * When I'm on the `/product/:id` page:
   * As a LI user I want to be able to edit my review.
     * I can click the "Edit" button next to my review and edit it.
 
-### Deleting
+### Delete a comment
 
 * When I'm on the `/product/:id` page:
   * As a LI user I want to be able to delete my review.
     * By clicking the "Delete" button next to my review I can delete the review.
 
-# Search 
+# Following % Photo feed
 
 * As a LO _or_ LI user I can use the search bar to find products by name.
   * I want to be able to search a product by name and have the search return any products that match my input.
+
+#Bonus: 
+
+## Direct messaging
+
+## Hashtags
