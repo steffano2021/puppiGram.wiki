@@ -111,7 +111,7 @@
 * As a LO _or_ LI user I can use the search bar to find products by name.
   * I want to be able to search a product by name and have the search return any products that match my input.
 
-#Bonus: 
+# Bonus: 
 
 ## Direct messaging
 
