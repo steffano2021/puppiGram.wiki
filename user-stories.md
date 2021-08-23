@@ -113,6 +113,6 @@
 
 # Bonus: 
 
-## Direct messaging
+### Direct messaging
 
-## Hashtags
+### Hashtags
