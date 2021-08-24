@@ -1,14 +1,15 @@
 # Users
-### Sign Up
 
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the sign-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data into.
+## Sign Up Functionality
+### User Story
+As a User, I want to create an account so I can use the website.
+### Acceptance Criteria
+- [ ] A link/button appears in the navigation for Sign Up (only when not already logged in)
+- [ ] When clicking the link/button the user is redirected to a sign up form.
+- [ ] After filling out the form and clicking a Submit button an account is created.
+- [ ] A message is displayed to the user indicating that the account has been created. (optional)
+- [ ] The user is redirected to an appropriate page (determined by the developer)
+- [ ] The user has some indication that the user is now logged in.
 
 ### Log in
 
@@ -134,4 +135,11 @@ hiring managers can learn more about me after looking at my project.
 ### Acceptance Criteria
 - [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your
 application
+
+## Deploy for the first time
+### User Story
+As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy
+changes consistently.
+### Acceptance Criteria
+- [ ] The cloned starter app has been deployed to Heroku.
 
