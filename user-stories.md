@@ -89,33 +89,38 @@ As a Logged in user, I want to view the most recent posted images on the home pa
 ### User Story
 As a Logged in user, I want to edit and update my images so I can correct errors. 
 ### Acceptance Criteria
+- [ ] cliking an image redirects to its page and if the image belongs to the logged in user, a edit button appears.
 - [ ] click "Edit" to make permanent changes to the image.
-- [ ] click "Edit" to make permanent changes to the image.
-- [ ] click "Edit" to make permanent changes to the image.
+- [ ] the changes appear on the image soon as user hits submit.
 
-
-### Delete an image
-
-* As a logged-in user, I can delete my images by clicking the Delete button from its page.
-  * When I'm on the `/products/:id` page:
-    * I can click on "Delete" to permanently delete an image.
-
+### User Story
+As a Logged in user, I want to delete my images by clicking the Delete button from its page. 
+### Acceptance Criteria
+- [ ] cliking an image redirects to its page and if the image belongs to the logged in user, a delete button appears.
+- [ ] click on "Delete" to permanently delete an image.
+- [ ] the image is no longer on my profile or home page.
+ 
+    
 # Likes
 
-### like an image
+### User Story
+As a Logged in user, I want to like an image so other users can see my support.
+### Acceptance Criteria
+- [ ] like button underneath an image.
+- [ ] a user cannot like their own image.
+- [ ] the likes amount next to it increases by 1.
 
-* When I'm on the home or image page:
-  * As a logged-in user, I can like an image.
+### User Story
+As a Logged in user, I want to see how many likes an image has received. 
+### Acceptance Criteria
+- [ ] likes amount next to the like button.
 
-### View likes on an image
+### User Story
+As a Logged in user, I want to unlike an image.
+### Acceptance Criteria
+- [ ] like button underneath an image, clicking it again removes my like.
+- [ ] the likes amount next to it drops count by 1.
 
-* When I'm on the image or home page:
-  * As a logged-in user, I can see who else has liked the image.
-
-### Delete a like on an image
-
-* When I'm on the image or home page:
- * As a logged-in user, I can unlike the image.
 
 # Commenting
 
