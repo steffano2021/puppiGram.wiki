@@ -127,4 +127,11 @@ application in a list of tabs.
 ### Acceptance Criteria
 - [ ] Favicon has been updated from the default icon provided by the project starter.
 
+## Create About Links on the Home Page
+### User Story
+As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective
+hiring managers can learn more about me after looking at my project.
+### Acceptance Criteria
+- [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your
+application
 
