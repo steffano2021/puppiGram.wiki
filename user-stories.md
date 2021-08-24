@@ -89,14 +89,14 @@ As a Logged in user, I want to view the most recent posted images on the home pa
 ### User Story
 As a Logged in user, I want to edit and update my images so I can correct errors. 
 ### Acceptance Criteria
-- [ ] cliking an image redirects to its page and if the image belongs to the logged in user, a edit button appears.
+- [ ] cliking an image redirects to its details page and if the image belongs to the logged in user, an edit button appears.
 - [ ] click "Edit" to make permanent changes to the image.
 - [ ] the changes appear on the image soon as user hits submit.
 
 ### User Story
 As a Logged in user, I want to delete my images by clicking the Delete button from its page. 
 ### Acceptance Criteria
-- [ ] cliking an image redirects to its page and if the image belongs to the logged in user, a delete button appears.
+- [ ] cliking an image redirects to its details page and if the image belongs to the logged in user, a delete button appears.
 - [ ] click on "Delete" to permanently delete an image.
 - [ ] the image is no longer on my profile or home page.
  
