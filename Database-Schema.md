@@ -11,7 +11,7 @@
 | updated_at |  date  | not null |
 
 
-# images
+# Images
 | column name | data type | details|
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
@@ -22,7 +22,7 @@
 | updated_at |  date  | not null |
 
 
-# comments
+# Comments
 | column name | data type | details|
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
@@ -33,7 +33,7 @@
 | updated_at |  date  | not null |
 
 
-# followers
+# Followers
 | column name | data type | details|
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
@@ -43,7 +43,7 @@
 | updated_at |  date  | not null |
 
 
-# likes
+# Likes
 | column name | data type | details|
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
