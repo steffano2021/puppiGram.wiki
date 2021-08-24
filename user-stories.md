@@ -100,27 +100,6 @@ As a Logged in user, I want to delete my images by clicking the Delete button fr
 - [ ] click on "Delete" to permanently delete an image.
 - [ ] the image is no longer on my profile or home page.
  
-    
-# Likes
-
-### User Story
-As a Logged in user, I want to like an image so other users can see my support.
-### Acceptance Criteria
-- [ ] like button underneath an image.
-- [ ] a user cannot like their own image.
-- [ ] the likes amount next to it increases by 1.
-
-### User Story
-As a Logged in user, I want to see how many likes an image has received. 
-### Acceptance Criteria
-- [ ] likes amount next to the like button.
-
-### User Story
-As a Logged in user, I want to unlike an image.
-### Acceptance Criteria
-- [ ] like button underneath an image, clicking it again removes my like.
-- [ ] the likes amount next to it drops count by 1.
-
 
 # Commenting
 
@@ -147,6 +126,27 @@ As a Logged in user, I want to delete my comment.
 ### Acceptance Criteria
 - [ ] on the image's detail page, a delete button appears next to my comments.
 - [ ] click the "Delete" button next to my comment to remove it.
+
+
+# Likes
+
+### User Story
+As a Logged in user, I want to like an image so other users can see my support.
+### Acceptance Criteria
+- [ ] like button underneath an image.
+- [ ] a user cannot like their own image.
+- [ ] the likes amount next to it increases by 1.
+
+### User Story
+As a Logged in user, I want to see how many likes an image has received. 
+### Acceptance Criteria
+- [ ] likes amount next to the like button.
+
+### User Story
+As a Logged in user, I want to unlike an image.
+### Acceptance Criteria
+- [ ] like button underneath an image, clicking it again removes my like.
+- [ ] the likes amount next to it drops count by 1.
 
 
 # Replace default README File
