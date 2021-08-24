@@ -113,8 +113,8 @@
 ### Feed
   * As a logged-in user, I can see only images people I am following have posted. 
 
-***Replace default README File***
-**User Story**
+***Replace default README File
+**User Story
 As a Project Manager, I want to see a completed Readme file so that I can understand more
 about your project.
 **Acceptance Criteria**
