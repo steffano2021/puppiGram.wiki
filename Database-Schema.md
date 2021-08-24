@@ -26,7 +26,7 @@
 | column name | data type | details|
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| product_id | int | not null, unique |
+| image_id | int | not null, unique |
 | user_id | int | not null |
 | description | string(100) | not null |
 | created_at |  date  | not null |
