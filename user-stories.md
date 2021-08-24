@@ -124,30 +124,62 @@ As a Logged in user, I want to unlike an image.
 
 # Commenting
 
-### Post a comment on an image 
+### User Story
+As a Logged in user, I want to comment on the image below it so I can share my opinion.
+### Acceptance Criteria
+- [ ] click image to be redirected to its detail page.  
+- [ ] an input comment box below the image. 
 
-* When I'm on the image or home page:
-  * As a logged-in user, I can comment on the image below it.
+### User Story
+As a Logged in user, I want to view comments associated to an image.
+### Acceptance Criteria
+- [ ] 2 most recent comments appear below the image on the home page.
+- [ ] all comments appear on its details page. 
 
-### View comments associated to an image
+### User Story
+As a Logged in user, I want to edit my comment so other users can see. 
+### Acceptance Criteria
+- [ ] on the image's detail page, a edit button appears next to my comments.
+- [ ] click the "Edit" button next to my comment and edit it.
 
-* When I'm on the image or home page:
-  * As a logged-in user, I can view mine and other comments people have left.
+### User Story
+As a Logged in user, I want to delete my comment.
+### Acceptance Criteria
+- [ ] on the image's detail page, a delete button appears next to my comments.
+- [ ] click the "Delete" button next to my comment to remove it.
 
-### Update your comments
 
-* When I'm on the image or home page:
-  * As a logged-in user, I cam edit my comments.
-    * I can click the "Edit" button next to my comment and edit it.
+# Replace default README File
+### User Story
+As a Project Manager, I want to see a completed Readme file so that I can understand more
+about your project.
+### Acceptance Criteria
+- [ ] Readme located at the root of your project has been updated with info from the wiki.
 
-### Delete a comment
+# Replace default favicon File
+### User Story
+As a Project Manager, I want to see an updated favicon so that I can easily identify your
+application in a list of tabs.
+### Acceptance Criteria
+- [ ] Favicon has been updated from the default icon provided by the project starter.
 
-* When I'm on the image or home page:
-  * As a logged-in user, I can delete my comment.
-    * By clicking the "Delete" button next to my comment.
+# Create About Links on the Home Page
+### User Story
+As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective
+hiring managers can learn more about me after looking at my project.
+### Acceptance Criteria
+- [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your
+application
 
-# Following % Photo feed
+# Deploy for the first time
+### User Story
+As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy
+changes consistently.
+### Acceptance Criteria
+- [ ] The cloned starter app has been deployed to Heroku.
 
+
+# Bonus:
 ### Following
   * As a logged-in user, I can follow other users by clicking follow on their profile page.
 
@@ -156,33 +188,4 @@ As a Logged in user, I want to unlike an image.
 
 ### Feed
   * As a logged-in user, I can see only images people I am following have posted. 
-
-## Replace default README File
-### User Story
-As a Project Manager, I want to see a completed Readme file so that I can understand more
-about your project.
-### Acceptance Criteria
-- [ ] Readme located at the root of your project has been updated with info from the wiki.
-
-## Replace default favicon File
-### User Story
-As a Project Manager, I want to see an updated favicon so that I can easily identify your
-application in a list of tabs.
-### Acceptance Criteria
-- [ ] Favicon has been updated from the default icon provided by the project starter.
-
-## Create About Links on the Home Page
-### User Story
-As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective
-hiring managers can learn more about me after looking at my project.
-### Acceptance Criteria
-- [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your
-application
-
-## Deploy for the first time
-### User Story
-As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy
-changes consistently.
-### Acceptance Criteria
-- [ ] The cloned starter app has been deployed to Heroku.
 
