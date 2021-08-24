@@ -1,5 +1,5 @@
 
-## Sign Up Functionality
+# Sign Up Functionality
 ### User Story
 As a User, I want to create an account so I can use the website.
 ### Acceptance Criteria
@@ -11,7 +11,7 @@ As a User, I want to create an account so I can use the website.
 - [ ] The user has some indication that the user is now logged in.
 
 
-## Login Functionality
+# Login Functionality
 ### User Story
 As a User, I want to login with my previously created account so I can use the website.
 ### Acceptance Criteria
@@ -26,7 +26,7 @@ logged in.
 the navigation bar.
 
 
-## Demo Login Functionality Complete
+# Demo Login Functionality Complete
 ### User Story
 As a Project Manager, I can use a Demo Account so that I can use the application without
 having to use the signup form.
@@ -38,7 +38,7 @@ previously created account for testing) without the need to fill out the signup/
 - [ ] The user is redirected as if they successfully completed the Log In form.
 
 
-## Auth Styling Complete
+# Auth Styling Complete
 ### User Story
 As a User, I would like to see at least basic styling on the signup and login forms so that the
 application doesn’t appear too similarly to the default application provided.
@@ -48,7 +48,7 @@ and wireframes.
 - [ ] Sign up and Login forms have been styled appropriately.
 
 
-## Logout Functionality Complete
+# Logout Functionality Complete
 ### User Story
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my
 permission.
@@ -60,7 +60,7 @@ in
 - [ ] The logged out user can log in with a separate account without issue.
 
 
-## Error handling Complete
+# Error handling Complete
 ### User Story
 As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a
 good experience when using my application.
