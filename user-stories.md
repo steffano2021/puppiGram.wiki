@@ -120,5 +120,11 @@ about your project.
 ### Acceptance Criteria
 - [ ] Readme located at the root of your project has been updated with info from the wiki.
 
+### Replace default favicon File
+## User Story
+As a Project Manager, I want to see an updated favicon so that I can easily identify your
+application in a list of tabs.
+## Acceptance Criteria
+- [ ] Favicon has been updated from the default icon provided by the project starter.
 
 
