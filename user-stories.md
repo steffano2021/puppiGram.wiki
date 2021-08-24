@@ -72,24 +72,27 @@ fails.
 - [ ] (Sign Up) A message is displayed to the end user indicating which fields are invalid.
 
 # Images
+### User Story
+As a Logged in user, I want to post a new image so other Logged in users can view it.
+### Acceptance Criteria
+- [ ] the image appears on the home page.
+- [ ] the image appears on the search page.
+- [ ] the image appears on the logged in user's profile page.
 
-### Post an image
+### User Story
+As a Logged in user, I want to view the most recent posted images on the home page.
+### Acceptance Criteria
+- [ ] images appears on the home page.
+- [ ] the most recent images appears on the home page.
+- [ ] cannot view anything until I log-in or sign-up.
 
-* As a logged-in user, I want to be able to post a new image. 
-  * When I'm on the `/images/new` page:
-    * I can create and post a new image.
-    * the image can include a caption.
+### User Story
+As a Logged in user, I want to edit and update my images so I can correct errors. 
+### Acceptance Criteria
+- [ ] click "Edit" to make permanent changes to the image.
+- [ ] click "Edit" to make permanent changes to the image.
+- [ ] click "Edit" to make permanent changes to the image.
 
-### View images
-
-* As a logged-in user, I can view the most recent posted images on the home page.
-* As a logged-out, I cannot view anything until I log-in or sign-up.
-
-### Update your images 
-
-* As a logged-in user, I can edit and update my images from its page.
-  * When I am on the `/image/:id` page:
-    * I can click "Edit" to make permanent changes to the image.
 
 ### Delete an image
 
