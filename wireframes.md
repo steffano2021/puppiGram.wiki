@@ -1,2 +1,2 @@
-
-![Database Schema](https://i.imgur.com/bAhG8mc.png)
+## Landing Page
+(https://i.imgur.com/bAhG8mc.png)
