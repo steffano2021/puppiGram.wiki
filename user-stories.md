@@ -137,7 +137,7 @@ As a Logged in user, I want to view comments associated to an image.
 - [ ] all comments appear on its details page. 
 
 ### User Story
-As a Logged in user, I want to edit my comment so other users can see. 
+As a Logged in user, I want to edit my comment if my thoughts have changed. 
 ### Acceptance Criteria
 - [ ] on the image's detail page, a edit button appears next to my comments.
 - [ ] click the "Edit" button next to my comment and edit it.
