@@ -11,9 +11,6 @@ As a User, I want to create an account so I can use the website.
 - [ ] The user has some indication that the user is now logged in.
 
 
-
-
-
 ## Login Functionality
 ### User Story
 As a User, I want to login with my previously created account so I can use the website.
