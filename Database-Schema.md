@@ -54,4 +54,4 @@
 
 
 
-![Database Schema](https://i.imgur.com/6aD9oew.png)
+![Database Schema](https://i.imgur.com/E0FK0xJ.png)
