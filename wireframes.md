@@ -1,2 +1,2 @@
 ## Landing Page
-!(https://i.imgur.com/bAhG8mc.png)
+![](https://i.imgur.com/bAhG8mc.png)
